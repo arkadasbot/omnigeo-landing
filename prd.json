@@ -1,0 +1,63 @@
+{
+  "project": "Omnigeo Landing Page",
+  "branchName": "ralph/omnigeo-landing-mvp",
+  "description": "Landing page for Omnigeo agency focusing on GEO (Generative Engine Optimization) services.",
+  "userStories": [
+    {
+      "id": "US-001",
+      "title": "Initial project setup and Tailwind configuration",
+      "description": "As a developer, I want a clean Next.js + Tailwind project structure so I can start building the landing page.",
+      "acceptanceCriteria": [
+        "Initialize Next.js project with App Router",
+        "Configure Tailwind CSS with custom brand colors (dark/neon-blue)",
+        "Typecheck passes"
+      ],
+      "priority": 1,
+      "passes": false,
+      "notes": ""
+    },
+    {
+      "id": "US-002",
+      "title": "Design and implement Hero section with GEO focus",
+      "description": "As a visitor, I want to understand the value of GEO immediately through a high-impact Hero section.",
+      "acceptanceCriteria": [
+        "Hero includes headline: 'Domina las respuestas de la IA'",
+        "Include sub-headline explaining GEO services in plain English",
+        "Primary CTA button: 'Auditoría GEO Gratis'",
+        "Verify in browser using dev-browser skill",
+        "Typecheck passes"
+      ],
+      "priority": 2,
+      "passes": false,
+      "notes": ""
+    },
+    {
+      "id": "US-003",
+      "title": "Implement Service Stack section",
+      "description": "As a potential client, I want to see the specific services offered (Listicles, Q&A, Consistency).",
+      "acceptanceCriteria": [
+        "Grid with 3 cards: Listicle Generation, Q&A Optimization, Consistency Engine",
+        "Consistent icons and typography",
+        "Verify in browser using dev-browser skill",
+        "Typecheck passes"
+      ],
+      "priority": 3,
+      "passes": false,
+      "notes": ""
+    },
+    {
+      "id": "US-004",
+      "title": "Add Contact/Audit CTA form",
+      "description": "As a lead, I want to be able to request an audit easily.",
+      "acceptanceCriteria": [
+        "Simple form with Name, Email, and Website URL",
+        "Form submission displays success message",
+        "Verify in browser using dev-browser skill",
+        "Typecheck passes"
+      ],
+      "priority": 4,
+      "passes": false,
+      "notes": ""
+    }
+  ]
+}
